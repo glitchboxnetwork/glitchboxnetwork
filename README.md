@@ -42,8 +42,8 @@ I'm Nabarun, also known as Tenrin. I'm a senior graphic designer, and I use AI a
 
 | Project | What it is |
 | --- | --- |
-| [Blink Test](https://moonlit-canary-987.convex.site) | Show people your website for five seconds and see, live, what they understood. Being made for Convex's Build Break, with Claude. [See the code](https://github.com/glitchboxnetwork/blink-test) |
-| [Nine Calls](https://nine-calls.vercel.app) | A 70-second shotcalling game for esports event booths. Being made for the Cloud9 x JetBrains hackathon, with Claude and Junie. [See the code](https://github.com/glitchboxnetwork/nine-calls) |
+| [Blink&nbsp;Test](https://moonlit-canary-987.convex.site) | Show people your website for five seconds and see, live, what they understood. Being made for Convex's Build Break, with Claude. [See the code](https://github.com/glitchboxnetwork/blink-test) |
+| [Nine&nbsp;Calls](https://nine-calls.vercel.app) | A 70-second shotcalling game for esports event booths. Being made for the Cloud9 x JetBrains hackathon, with Claude and Junie. [See the code](https://github.com/glitchboxnetwork/nine-calls) |
 
 Screenshots and demo videos are on the [hackathons page](https://www.tenrin.dev/hackathons).
 
