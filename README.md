@@ -1,4 +1,4 @@
-<a href="https://www.tenrin.dev"><img src="images/banner.png" alt="Hi, I'm Nabarun, crafting bold ideas into living pixels. Graphic design, AI visuals and apps." width="100%"></a>
+<a href="https://www.tenrin.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img src="images/banner-light.svg" alt="Tenrin, spelled out in glowing orange pixels with two Skyfold characters on top. Graphic design, AI visuals, apps and games." width="100%"></picture></a>
 
 I'm Nabarun, also known as Tenrin. I'm a senior graphic designer, and I use AI and Canva to make social posts, thumbnails, ad visuals and simple, well-designed websites. I also design and build small apps and games with AI tools.
 
